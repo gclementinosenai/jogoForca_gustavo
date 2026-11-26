@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Forca</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body{
+            text-align: center;
+            margin-top: 50px;
+            background-color: rgb(65, 0, 84);
+        }
+
+        .container{
+            color: aliceblue;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        .subtitulo{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        button{
+            border-radius: 15px;
+        }
+
+        #palavra {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px 0;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .letra {
+            width: 25px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎮 Jogo da Forca 🎮</h1>
+
+        <p class="subtitulo">
+            Descubra a palavra antes que suas vidas acabem!
+        </p>
+
+        <div class="vidas">
+            Vidas restantes: <span id="vidas">6</span> ❤️
+        </div>
+
+        <div id="forca">
+            <pre id="desenho"></pre>
+        </div>
+
+        <div id="palavra"></div>
+        
+        <p id="tema">Tema</p>
+        
+        <p id="mensagem">Escolha uma letra para começar!</p>
+
+        <div id="teclado"></div>
+
+        <button id="reiniciar">
+            Reiniciar Jogo
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
